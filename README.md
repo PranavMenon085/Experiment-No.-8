@@ -490,6 +490,7 @@ Function: else - Executes when loop completes without break; print() - Output
 Source: Built-in Python keyword and function (no import required)
 
 Step 6: Stop
+
 CONCLUSION
 
 The study of the for loop in Python was completed successfully. Various programs were implemented to demonstrate the use of for loops with range(), lists, nested loops, and the for-else construct. Practical applications including summation, matrix operations, pattern printing, permutation generation, and prime number generation were explored and understood.
