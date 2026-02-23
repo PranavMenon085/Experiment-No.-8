@@ -103,7 +103,14 @@ Logic: Iterate i from 1 to 5; print i at each step
 Syntax:
 for i in range(1, 6):
     print(i)
-
+    
+    OR
+    
+i = 1
+list =[1,2,3,4,5] ---> List Creation
+for i in list:
+  print(i)
+  
 8) To Print Even Numbers from 2 to 10
 
 This program uses the step parameter of range() to skip odd numbers and print only even values between 2 and 10.
