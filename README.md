@@ -234,14 +234,14 @@ for num in range(2, 50):
 
 ALGORITHMS:
 
-Algorithm 1: Print First 5 Numbers
+Algorithm 1: Print First 5 Numbers (Using range())
 
 Step 1: Start
 
 Step 2: Initialize loop variable i
 
 Command: for i in range(1, 6):
-Function: range() - Built-in function to generate a sequence
+Function: range() - Built-in function to generate a sequence from 1 to 5 (inclusive)
 Source: Built-in Python function (no import required)
 
 Step 3: Print current value of i
@@ -252,14 +252,38 @@ Source: Built-in Python function (no import required)
 
 Step 4: Stop
 
-Algorithm 2: Print Even Numbers from 2 to 10
+Algorithm 2: Print First 5 Numbers (Using a List)
 
 Step 1: Start
 
-Step 2: Initialize loop with step of 2
+Step 2: Create a list of numbers 1 to 5
+
+Command: list = [1, 2, 3, 4, 5]
+Function: [] - List literal; stores elements in order
+Source: Built-in Python data structure (no import required)
+
+Step 3: Iterate over each element in the list
+
+Command: for i in list:
+Function: for...in - Iterates through each element of the list sequentially
+Source: Built-in Python keyword (no import required)
+
+Step 4: Print current element
+
+Command: print(i)
+Function: print() - Built-in output function
+Source: Built-in Python function (no import required)
+
+Step 5: Stop
+
+Algorithm 3: Print Even Numbers from 2 to 10
+
+Step 1: Start
+
+Step 2: Initialize loop with step of 2 starting from 2
 
 Command: for i in range(2, 11, 2):
-Function: range(start, stop, step) - Generates numbers with given step
+Function: range(start, stop, step) - Generates numbers 2, 4, 6, 8, 10 by incrementing with step 2
 Source: Built-in Python function (no import required)
 
 Step 3: Print current value of i
@@ -270,7 +294,7 @@ Source: Built-in Python function (no import required)
 
 Step 4: Stop
 
-Algorithm 3: Sum of First Five Numbers
+Algorithm 4: Sum of First Five Numbers
 
 Step 1: Start
 
@@ -283,8 +307,7 @@ Source: Built-in Python operator (no import required)
 Step 3: Iterate from 1 to 5 and accumulate sum
 
 Command: for i in range(1, 6): sum = sum + i
-Function: range() - Built-in sequence generator
-Function: + - Addition operator
+Function: range() - Built-in sequence generator; + - Addition operator
 Source: Built-in Python function and operator (no import required)
 
 Step 4: Print the result
@@ -295,15 +318,14 @@ Source: Built-in Python function (no import required)
 
 Step 5: Stop
 
-Algorithm 4: Sum of First N Numbers
+Algorithm 5: Sum of First N Numbers (User Input)
 
 Step 1: Start
 
 Step 2: Accept input from user
 
 Command: n = int(input("Enter the number : "))
-Function: input() - Built-in function for user input
-Function: int() - Built-in function for type conversion
+Function: input() - Built-in function for user input; int() - Built-in function for type conversion
 Source: Built-in Python functions (no import required)
 
 Step 3: Initialize sum to 0
@@ -326,7 +348,7 @@ Source: Built-in Python function (no import required)
 
 Step 6: Stop
 
-Algorithm 5: Print Matrix Using Nested For Loop
+Algorithm 6: Print Matrix Using Nested For Loop (Index-Based Method)
 
 Step 1: Start
 
@@ -362,7 +384,31 @@ Source: Built-in Python function (no import required)
 
 Step 7: Stop
 
-Algorithm 6: Matrix Multiplication
+Algorithm 7: Print Matrix (Direct Row Iteration Method)
+
+Step 1: Start
+
+Step 2: Define matrix A
+
+Command: A = [[1,2,3],[4,5,6],[7,8,9]]
+Function: List of lists - 2D data structure
+Source: Built-in Python data structure (no import required)
+
+Step 3: Iterate directly over each row in the matrix
+
+Command: for row in A:
+Function: for...in - Iterates through each sublist (row) in the outer list
+Source: Built-in Python keyword (no import required)
+
+Step 4: Print the current row
+
+Command: print(row)
+Function: print() - Built-in output function; prints the entire sublist
+Source: Built-in Python function (no import required)
+
+Step 5: Stop
+
+Algorithm 8: Matrix Multiplication
 
 Step 1: Start
 
@@ -372,51 +418,119 @@ Command: Result = [[0,0,0],[0,0,0],[0,0,0]]
 Function: List of lists
 Source: Built-in Python data structure (no import required)
 
-Step 3: Triple nested loop to compute matrix product
+Step 3: Outer loop over rows of A (index i)
 
-Command: for i in range(3): for j in range(3): for k in range(3): Result[i][j] += A[i][k] * B[k][j]
-Function: range() - Sequence generator; += - Augmented assignment; * - Multiplication
+Command: for i in range(3):
+Function: range() - Sequence generator
+Source: Built-in Python function (no import required)
+
+Step 4: Middle loop over columns of B (index j)
+
+Command: for j in range(3):
+Function: range() - Sequence generator
+Source: Built-in Python function (no import required)
+
+Step 5: Inner loop over shared dimension (index k)
+
+Command: for k in range(3):
+Function: range() - Sequence generator
+Source: Built-in Python function (no import required)
+
+Step 6: Accumulate dot product into result element
+
+Command: Result[i][j] += A[i][k] * B[k][j]
+Function: += - Augmented assignment; * - Multiplication
 Source: Built-in Python functions and operators (no import required)
 
-Step 4: Print result matrix row by row
+Step 7: Print result matrix row by row
 
 Command: for row in Result: print(row)
 Function: print() - Built-in output function
 Source: Built-in Python function (no import required)
 
-Step 5: Stop
+Step 8: Stop
 
-Algorithm 7: Permutations of Three Numbers
+Algorithm 9: All Permutations of Three Numbers (With Distinctness Check)
 
 Step 1: Start
 
 Step 2: Define three numbers and store in a list
 
-Command: d = [d1, d2, d3]
+Command: d1 = 1; d2 = 2; d3 = 3; d = [d1, d2, d3]
 Function: List - Built-in data structure
 Source: Built-in Python (no import required)
 
-Step 3: Triple nested loop over indices
+Step 3: Outer loop over first position index
 
-Command: for i in range(0,3): for j in range(0,3): for k in range(0,3):
+Command: for i in range(0, 3):
 Function: range() - Sequence generator
 Source: Built-in Python function (no import required)
 
-Step 4: Check all three indices are distinct
+Step 4: Middle loop over second position index
+
+Command: for j in range(0, 3):
+Function: range() - Sequence generator
+Source: Built-in Python function (no import required)
+
+Step 5: Inner loop over third position index
+
+Command: for k in range(0, 3):
+Function: range() - Sequence generator
+Source: Built-in Python function (no import required)
+
+Step 6: Check all three indices refer to distinct values
 
 Command: if(d[i] != d[j] and d[i] != d[k] and d[j] != d[k]):
 Function: != - Inequality operator; and - Logical AND
 Source: Built-in Python operators (no import required)
 
-Step 5: Print valid combination
+Step 7: Print valid combination
 
 Command: print(d[i], d[j], d[k])
 Function: print() - Built-in output function
 Source: Built-in Python function (no import required)
 
-Step 6: Stop
+Step 8: Stop
 
-Algorithm 8: Right Angled Triangle Pattern
+Algorithm 10: All Arrangements of Three Numbers (Without Distinctness Check — Demonstrates Incorrect Output)
+
+Step 1: Start
+
+Step 2: Define three numbers and store in a list
+
+Command: d1 = 5; d2 = 2; d3 = 8; d = [d1, d2, d3]
+Function: List - Built-in data structure
+Source: Built-in Python (no import required)
+
+Step 3: Outer loop over first position index
+
+Command: for i in range(0, 3):
+Function: range() - Sequence generator
+Source: Built-in Python function (no import required)
+
+Step 4: Middle loop over second position index
+
+Command: for j in range(0, 3):
+Function: range() - Sequence generator
+Source: Built-in Python function (no import required)
+
+Step 5: Inner loop over third position index
+
+Command: for k in range(0, 3):
+Function: range() - Sequence generator
+Source: Built-in Python function (no import required)
+
+Step 6: Print every combination including those with repeated digits (no condition applied)
+
+Command: print(d[i], d[j], d[k])
+Function: print() - Built-in output function
+Source: Built-in Python function (no import required)
+
+Step 7: Stop
+
+Note: Without the if condition, the triple nested loop produces all 3³ = 27 ordered arrangements including repetitions (e.g., 5 5 5, 5 5 2, etc.). This demonstrates why the distinctness check in Algorithm 9 is essential — omitting the if condition yields incorrect results for permutation generation.
+
+Algorithm 11: Right Angled Triangle Pattern (Ascending — User Input Rows)
 
 Step 1: Start
 
@@ -432,10 +546,10 @@ Command: for i in range(rows):
 Function: range() - Sequence generator
 Source: Built-in Python function (no import required)
 
-Step 4: Inner loop to print stars
+Step 4: Inner loop to print (i+1) stars in current row
 
 Command: for j in range(i + 1): print("*", end=" ")
-Function: range(); print() with end parameter
+Function: range(); print() with end parameter - Suppresses newline between stars
 Source: Built-in Python functions (no import required)
 
 Step 5: Move to next line after each row
@@ -446,7 +560,25 @@ Source: Built-in Python function (no import required)
 
 Step 6: Stop
 
-Algorithm 9: Pyramid Pattern
+Algorithm 12: Right Angled Triangle Pattern (Descending — Fixed 5 Rows)
+
+Step 1: Start
+
+Step 2: Loop from 5 down to 1
+
+Command: for i in range(5, 0, -1):
+Function: range(start, stop, step) - Generates values 5, 4, 3, 2, 1 using step -1
+Source: Built-in Python function (no import required)
+
+Step 3: Print i stars on the current row
+
+Command: print("*" * i)
+Function: * - String repetition operator; print() - Built-in output function
+Source: Built-in Python operators and function (no import required)
+
+Step 4: Stop
+
+Algorithm 13: Pyramid Shaped Triangle
 
 Step 1: Start
 
@@ -454,13 +586,13 @@ Step 2: Set number of rows
 
 Command: rows = 5
 
-Step 3: Loop through each row
+Step 3: Loop through each row from 1 to rows
 
 Command: for i in range(1, rows + 1):
 Function: range() - Sequence generator
 Source: Built-in Python function (no import required)
 
-Step 4: Print spaces and stars for pyramid shape
+Step 4: Print leading spaces followed by stars to form pyramid shape
 
 Command: print(" " * (rows - i) + "* " * i)
 Function: * - String repetition operator; + - String concatenation; print() - Output
@@ -468,7 +600,7 @@ Source: Built-in Python operators and function (no import required)
 
 Step 5: Stop
 
-Algorithm 10: Generate Prime Numbers (For-Else)
+Algorithm 14: Generate Prime Numbers (For-Else)
 
 Step 1: Start
 
@@ -478,19 +610,19 @@ Command: for num in range(2, 50):
 Function: range() - Sequence generator
 Source: Built-in Python function (no import required)
 
-Step 3: Inner loop to test divisibility
+Step 3: Inner loop to test divisibility by all numbers from 2 to num-1
 
 Command: for i in range(2, num):
 Function: range() - Sequence generator
 Source: Built-in Python function (no import required)
 
-Step 4: Check if num is divisible by i
+Step 4: Check if num is divisible by i; if so, break inner loop
 
 Command: if num % i == 0: break
 Function: % - Modulo operator; == - Equality; break - Loop termination
 Source: Built-in Python operators and keyword (no import required)
 
-Step 5: Print num if no divisor was found (else block)
+Step 5: Print num only if inner loop completed without a break (else block)
 
 Command: else: print(num)
 Function: else - Executes when loop completes without break; print() - Output
@@ -500,4 +632,4 @@ Step 6: Stop
 
 CONCLUSION
 
-The study of the for loop in Python was completed successfully. Various programs were implemented to demonstrate the use of for loops with range(), lists, nested loops, and the for-else construct. Practical applications including summation, matrix operations, pattern printing, permutation generation, and prime number generation were explored and understood.
+The study of the for loop in Python was completed successfully. multiplication, pattern printing, permutation generation (correct and incorrect approaches), and prime number generation were explored and understood. The comparison between the permutation programs with and without the distinctness condition clearly illustrated the importance of proper conditional logic in nested loop structures.
