@@ -205,7 +205,6 @@ Step 3: Three nested loops with uniqueness condition
    - Source: Built-in Python operators and function (no import required)
 Step 4: Stop
 
-Note: Algorithm 11 demonstrates the wrong output when the uniqueness condition (if statement) is removed — all 27 combinations including repetitions are printed instead of 6 unique permutations.
 
 Algorithm 12: Right-Angled Triangle (Ascending)
 Step 1: Start
